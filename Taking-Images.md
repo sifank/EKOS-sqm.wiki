@@ -24,7 +24,7 @@ Once you have a good image:
 ![EKOS-camera-queue](https://user-images.githubusercontent.com/40527717/233899952-b5bb3480-367a-4647-9915-923c30de4f6a.png)
 
 * Now click on the black right-pointing triangle below and on the right of the queue area
-  * You can click on the black square icon to stop/cancel
+  * There will either be a black square icon or a double bar icon to stop/cancel/pause
 
 * Other icons of interest - located above the queue area
   * '+', add another job to the queue

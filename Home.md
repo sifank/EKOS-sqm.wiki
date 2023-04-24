@@ -1,5 +1,7 @@
 # EKOS/indi base SQM
 
+* [[Configuring INDI|Configuring INDI]]
+
 * [[Configuring EKOS|Configuring EKOS]]
 
 * [[Taking Images|Taking Images]]

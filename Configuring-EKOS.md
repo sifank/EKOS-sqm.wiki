@@ -1,7 +1,8 @@
 ## Configuring EKOS
 
 Start KSTARS and click on the dome icon to start EKOS.  
-![FITSimage](https://user-images.githubusercontent.com/40527717/233897516-686a1ce2-bed2-45cf-9705-6fa8e5206347.png)
+![KSTARS-main](https://user-images.githubusercontent.com/40527717/233897618-700946e4-1558-485a-82e1-295668ae7bcb.png)
+
 
 Example not connected EKOS page:
 ![EKOS-not-connected](https://user-images.githubusercontent.com/40527717/233894893-e1c7aee2-a88b-4012-88c5-9c19f065be4f.png)

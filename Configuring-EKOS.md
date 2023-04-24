@@ -1,6 +1,9 @@
 ## Configuring EKOS
 
-Start KSTARS and click on the dome icon to start EKOS.  Example not connected EKOS page:
+Start KSTARS and click on the dome icon to start EKOS.  
+![FITSimage](https://user-images.githubusercontent.com/40527717/233897516-686a1ce2-bed2-45cf-9705-6fa8e5206347.png)
+
+Example not connected EKOS page:
 ![EKOS-not-connected](https://user-images.githubusercontent.com/40527717/233894893-e1c7aee2-a88b-4012-88c5-9c19f065be4f.png)
 
 On the EKOS page click the pencil to create a new profile and fill out accordingly:

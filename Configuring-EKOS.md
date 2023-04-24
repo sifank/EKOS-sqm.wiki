@@ -12,4 +12,21 @@ After saving the profile, click the left pointing triangle to connect to INDI.  
 It might bring up a Optical Train page. Fill it out as in this image.  If it doesn't, then on the EKOS camera page, there is a pencil by the 'Train' field you can click on to set this.
 ![EKOS-optical-train](https://user-images.githubusercontent.com/40527717/233896133-dc27aeff-e20b-4536-9ab7-8fe885a1e8f6.png)
 
+On the EKOS Camera page:
+* Set the Cooler temp field, click 'On'
+* Set the Exposure
+* Set the Gain and Offset
+* Set the Target name
+* Set the Directory to where you want the images stored on your 'CLIENT' system (tablet/phone/mac/desktop)
+* Under the large white square on the right, there's a blue dot, click that to take an image
+* Next to that is a two arrow'ed icon, that will loop taking images
+* Next to that is a pedestal with a red dot in it - that will bring up a video screen (useful for focus)
+* NOTE: the actions so far will only display images, not save them.  See [Taking Images|Taking Images]
+![EKOS-camera](https://user-images.githubusercontent.com/40527717/233896985-6bc3b11a-303c-4f67-8009-62e54887c8cb.png)
+
+Example Image screen:
+![FITSimage](https://user-images.githubusercontent.com/40527717/233897294-d08f0001-1a40-4609-8fd3-565c9dcbee1d.png)
+
+
+
 

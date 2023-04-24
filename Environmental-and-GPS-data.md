@@ -7,7 +7,7 @@ The KOBSweather main tab shows the over all status.  The alarm values are set on
 ![KOBSweather-main](https://user-images.githubusercontent.com/40527717/233910547-9d0a15c7-9191-4cea-bc0e-7d3fb64b4ca8.png)
 
 The Parameters tab show the current conditions and scrolling down you can set the alarm values.
-* Note: wind, rain, gust are not collected with the allskysqm setup
+* Note: wind, rain, gust and lux are not collected with the allskysqm setup
 ![KOBSweather-parameters](https://user-images.githubusercontent.com/40527717/233910751-a333c6da-f47a-4b2d-a268-c32ed9f935f8.png)
 
 GPS data can be found on the main tab for GPS:
